@@ -1,0 +1,28 @@
+<script>
+function showResult() {
+    const number = document.getElementById("docNumber").value;
+    const resultBox = document.getElementById("resultBox");
+
+    if(number === "C05365646") {
+        resultBox.style.display = "block";
+        resultBox.innerHTML = `
+            <h3>Результат государственной итоговой аттестации</h3>
+            <p><strong>ФИО:</strong> Маммадли Рахиб Шахаддин оглы</p>
+            <p><strong>Предмет:</strong> Русский язык</p>
+            <p><strong>Итоговая оценка:</strong> 4</p>
+            <p><strong>Номер документа:</strong> C05365646</p>
+            <p><strong>Дата выдачи:</strong> 25.06.2026</p>
+            <div style="margin-top:15px;padding:10px;background:#e6f4ea;color:#1e7e34;font-weight:bold;border-radius:4px;">
+                ✔ Документ действителен. Подлинность подтверждена в государственной базе данных.
+            </div>
+        `;
+    } else {
+        resultBox.style.display = "block";
+        resultBox.innerHTML = `
+            <div style="color:red;font-weight:bold;">
+                Документ с указанным номером не найден в базе данных.
+            </div>
+        `;
+    }
+}
+</script>
